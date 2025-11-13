@@ -1,0 +1,15 @@
+//
+//  Config.swift.template
+//  activity
+//
+//  Created by Hussein Alsari on 19/05/1447 AH.
+//
+//  INSTRUCTIONS:
+//  1. Copy this file to Config.swift
+//  2. Replace YOUR_OPENAI_API_KEY with your actual OpenAI API key
+//  3. Never commit Config.swift to git
+
+
+enum Config {
+    static let openAIKey = "YOUR_OPENAI_API_KEY"
+}
